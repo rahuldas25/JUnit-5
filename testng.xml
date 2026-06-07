@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+    <test name="groupingtest">
+        <groups>
+            <run>
+                <include name="Farvision"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.java.JUnit._5.TestNG.GroupingTestNG"/>
+        </classes>
+
+    </test>
+</suite>
